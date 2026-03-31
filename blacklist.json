@@ -17,6 +17,7 @@
         "http-proxy.js": "Typosquat of http-proxy",
         "discordi.js": "Typosquat of discord.js",
         "loadash": "Typosquat of lodash",
-        "require-ports": "Typosquat of require-port"
+        "require-ports": "Typosquat of require-port",
+        "axios": "Known vulnerability — prototype pollution and SSRF in older versions"
     }
 }
