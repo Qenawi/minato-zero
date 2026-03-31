@@ -1,0 +1,5 @@
+# minato - npm dependency red-flag scanner
+# Python >= 3.7 required
+# Core: stdlib only (json, os, sys, argparse, subprocess)
+
+setuptools>=65.0

@@ -1,0 +1,22 @@
+{
+    "packages": {
+        "event-stream": "Known supply-chain attack (flatmap-stream incident)",
+        "flatmap-stream": "Malicious package injected into event-stream",
+        "ua-parser-js": "Compromised in Oct 2021 supply-chain attack",
+        "coa": "Compromised in Nov 2021 supply-chain attack",
+        "rc": "Compromised in Nov 2021 supply-chain attack",
+        "colors": "Sabotaged by maintainer (infinite loop in v1.4.1)",
+        "faker": "Sabotaged by maintainer (emptied in v6.6.6)",
+        "node-ipc": "Protestware - destructive payload added",
+        "peacenotwar": "Protestware dependency of node-ipc",
+        "crossenv": "Typosquat of cross-env, steals environment variables",
+        "babelcli": "Typosquat of babel-cli",
+        "mongose": "Typosquat of mongoose",
+        "d3.js": "Typosquat of d3",
+        "gruntcli": "Typosquat of grunt-cli",
+        "http-proxy.js": "Typosquat of http-proxy",
+        "discordi.js": "Typosquat of discord.js",
+        "loadash": "Typosquat of lodash",
+        "require-ports": "Typosquat of require-port"
+    }
+}

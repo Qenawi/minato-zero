@@ -1,0 +1,52 @@
+{
+    "indicators": [
+        {
+            "path": "/Library/Caches/com.apple.act.mond",
+            "description": "Known macOS malware persistence cache",
+            "severity": "high",
+            "platform": "darwin"
+        },
+        {
+            "path": "~/.npm/_logs/../.node-repl-history-backdoor",
+            "description": "Suspicious npm hijack artifact",
+            "severity": "high",
+            "platform": "all"
+        },
+        {
+            "path": "/tmp/.npm-cache-update",
+            "description": "Fake npm cache used by malicious packages",
+            "severity": "medium",
+            "platform": "all"
+        },
+        {
+            "path": "~/.node_modules/.cache/.credentials",
+            "description": "Credential exfil drop used by typosquat packages",
+            "severity": "high",
+            "platform": "all"
+        },
+        {
+            "path": "/Library/LaunchDaemons/com.apple.act.mond.plist",
+            "description": "macOS LaunchDaemon persistence for act.mond malware",
+            "severity": "high",
+            "platform": "darwin"
+        },
+        {
+            "path": "~/.ssh/authorized_keys2",
+            "description": "Secondary SSH authorized keys (often used for unauthorized access)",
+            "severity": "medium",
+            "platform": "all"
+        },
+        {
+            "path": "/tmp/.ICE-unix/.npm-seed",
+            "description": "Hidden npm payload staging directory",
+            "severity": "high",
+            "platform": "linux"
+        },
+        {
+            "path": "~/.config/.npm-token-exfil",
+            "description": "npm token exfiltration artifact",
+            "severity": "high",
+            "platform": "all"
+        }
+    ]
+}
